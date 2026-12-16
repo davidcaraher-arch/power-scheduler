@@ -24,7 +24,7 @@ It also has a live view of the current profile and battery level, an optional ba
 
 ## Install
 
-1. Download **PowerScheduler-Setup-1.0.0.exe** from the [latest release](../../releases).
+1. Download **PowerScheduler-Setup-1.0.1.exe** from the [latest release](../../releases).
 2. Run it and accept the admin prompt. If Windows shows "Windows protected your PC", click **More info › Run anyway**. The installer isn't code-signed yet, so Windows doesn't recognise it.
 3. Tick **Open Power Scheduler** at the end.
 

@@ -1,4 +1,4 @@
-﻿# Power Scheduler v1.0 - switches Windows power mode, refresh rate, brightness cap, CPU limit and
+﻿# Power Scheduler v1.0.1 - switches Windows power mode, refresh rate, brightness cap, CPU limit and
 # Energy Saver automatically, depending on whether you're on the charger and the time of day.
 # MIT licence - see LICENSE. https://github.com/davidcaraher-arch/power-scheduler
 #
